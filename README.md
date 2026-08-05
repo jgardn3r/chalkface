@@ -1,9 +1,5 @@
-# Chalkface Operator Guide
+# Theatre Operator Guide
 
-For powering on see [powering-on.md](powering-on.md).
-
-For show operation see [show-operation.md](show-opertaion.md).
-
-For powering down see [powering-down.md](powering-down.md).
+Please see the README.md in the relevant show's folder.
 
 If you have any questions, please reach out.
